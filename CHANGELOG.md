@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 147
-- mobile: maintenance and dependency updates (2026-11-28 13:07)
+## Sprint 148
+- mobile: maintenance and dependency updates (2026-11-29 08:43)
