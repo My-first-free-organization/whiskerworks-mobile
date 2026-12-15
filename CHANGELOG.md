@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 183
-- mobile: maintenance and dependency updates (2026-12-14 13:08)
+## Sprint 184
+- mobile: maintenance and dependency updates (2026-12-15 07:13)
